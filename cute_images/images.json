@@ -1,0 +1,424 @@
+{
+  "updated_at": "2026-12-31T00:02:33.728785+00:00",
+  "count": 12,
+  "categories": [
+    {
+      "id": "animals",
+      "name": "Animals",
+      "color": "#f97316",
+      "visible": true
+    },
+    {
+      "id": "characters",
+      "name": "Characters",
+      "color": "#10b981",
+      "visible": true
+    },
+    {
+      "id": "icons",
+      "name": "Icons",
+      "color": "#3b82f6",
+      "visible": true
+    },
+    {
+      "id": "food",
+      "name": "Food",
+      "color": "#ec4899",
+      "visible": true
+    }
+  ],
+  "images": [
+    {
+      "id": "happy_corgi_puppy_sitting_3d",
+      "name": "Happy Corgi Puppy Sitting",
+      "slug": "happy_corgi_puppy_sitting",
+      "category": "animals",
+      "style": "3d",
+      "filename": "happy_corgi_puppy_sitting_3d.png",
+      "url": "cute_images/happy_corgi_puppy_sitting_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d happy corgi puppy sitting",
+      "tags": [
+        "happy",
+        "corgi",
+        "puppy",
+        "sitting",
+        "3d",
+        "animals",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ca8b4c",
+        "#d6b185",
+        "#ebe0c8",
+        "#9a5e27"
+      ],
+      "prompt": "cute happy corgi puppy sitting, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:00:50.712274+00:00"
+    },
+    {
+      "id": "sleepy_red_panda_holding_boba_tea_3d",
+      "name": "Sleepy Red Panda Holding Boba Tea",
+      "slug": "sleepy_red_panda_holding_boba_tea",
+      "category": "animals",
+      "style": "3d",
+      "filename": "sleepy_red_panda_holding_boba_tea_3d.png",
+      "url": "cute_images/sleepy_red_panda_holding_boba_tea_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d sleepy red panda holding boba tea",
+      "tags": [
+        "sleepy",
+        "red",
+        "panda",
+        "holding",
+        "boba",
+        "tea",
+        "3d",
+        "animals",
+        "png"
+      ],
+      "dominant_colors": [
+        "#e7560d",
+        "#e0933c",
+        "#5d3322",
+        "#f3d68b"
+      ],
+      "prompt": "cute sleepy red panda holding boba tea, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:00.407253+00:00"
+    },
+    {
+      "id": "calico_kitten_waving_tiny_paw_clay",
+      "name": "Calico Kitten Waving Tiny Paw",
+      "slug": "calico_kitten_waving_tiny_paw",
+      "category": "animals",
+      "style": "clay",
+      "filename": "calico_kitten_waving_tiny_paw_clay.png",
+      "url": "cute_images/calico_kitten_waving_tiny_paw_clay.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute clay calico kitten waving tiny paw",
+      "tags": [
+        "calico",
+        "kitten",
+        "waving",
+        "paw",
+        "clay",
+        "animals",
+        "png"
+      ],
+      "dominant_colors": [
+        "#d59c70",
+        "#c7c0b4",
+        "#986a59",
+        "#fad393"
+      ],
+      "prompt": "cute calico kitten waving tiny paw, cute 3D polymer clay toy, rounded squishy shape, glossy eyes, rosy cheeks, bright vibrant colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:10.851445+00:00"
+    },
+    {
+      "id": "fluffy_bunny_holding_pink_strawberry_3d",
+      "name": "Fluffy Bunny Holding Pink Strawberry",
+      "slug": "fluffy_bunny_holding_pink_strawberry",
+      "category": "animals",
+      "style": "3d",
+      "filename": "fluffy_bunny_holding_pink_strawberry_3d.png",
+      "url": "cute_images/fluffy_bunny_holding_pink_strawberry_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d fluffy bunny holding pink strawberry",
+      "tags": [
+        "fluffy",
+        "bunny",
+        "holding",
+        "pink",
+        "strawberry",
+        "3d",
+        "animals",
+        "png"
+      ],
+      "dominant_colors": [
+        "#b2886d",
+        "#cda081",
+        "#e9c7a6",
+        "#995840"
+      ],
+      "prompt": "cute fluffy bunny holding pink strawberry, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:20.310862+00:00"
+    },
+    {
+      "id": "baby_penguin_wearing_yellow_scarf_3d",
+      "name": "Baby Penguin Wearing Yellow Scarf",
+      "slug": "baby_penguin_wearing_yellow_scarf",
+      "category": "animals",
+      "style": "3d",
+      "filename": "baby_penguin_wearing_yellow_scarf_3d.png",
+      "url": "cute_images/baby_penguin_wearing_yellow_scarf_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d baby penguin wearing yellow scarf",
+      "tags": [
+        "baby",
+        "penguin",
+        "wearing",
+        "yellow",
+        "scarf",
+        "3d",
+        "animals",
+        "png"
+      ],
+      "dominant_colors": [
+        "#e6c84f",
+        "#5f5343",
+        "#f9f186",
+        "#b19558"
+      ],
+      "prompt": "cute baby penguin wearing yellow scarf, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:28.995159+00:00"
+    },
+    {
+      "id": "smiling_frog_wearing_tiny_gold_crown_3d",
+      "name": "Smiling Frog Wearing Tiny Gold Crown",
+      "slug": "smiling_frog_wearing_tiny_gold_crown",
+      "category": "characters",
+      "style": "3d",
+      "filename": "smiling_frog_wearing_tiny_gold_crown_3d.png",
+      "url": "cute_images/smiling_frog_wearing_tiny_gold_crown_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d smiling frog wearing tiny gold crown",
+      "tags": [
+        "smiling",
+        "frog",
+        "wearing",
+        "gold",
+        "crown",
+        "3d",
+        "characters",
+        "png"
+      ],
+      "dominant_colors": [
+        "#96d80c",
+        "#d9e65c",
+        "#a5ae3a",
+        "#856f1c"
+      ],
+      "prompt": "cute smiling frog wearing tiny gold crown, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:38.546721+00:00"
+    },
+    {
+      "id": "cute_little_robot_waving_happily_3d",
+      "name": "Cute Little Robot Waving Happily",
+      "slug": "cute_little_robot_waving_happily",
+      "category": "characters",
+      "style": "3d",
+      "filename": "cute_little_robot_waving_happily_3d.png",
+      "url": "cute_images/cute_little_robot_waving_happily_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d cute little robot waving happily",
+      "tags": [
+        "little",
+        "robot",
+        "waving",
+        "happily",
+        "3d",
+        "characters",
+        "png"
+      ],
+      "dominant_colors": [
+        "#d58840",
+        "#cbaa82",
+        "#ecdbb7",
+        "#925122"
+      ],
+      "prompt": "cute cute little robot waving happily, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:48.049781+00:00"
+    },
+    {
+      "id": "friendly_baby_astronaut_floating_chibi",
+      "name": "Friendly Baby Astronaut Floating",
+      "slug": "friendly_baby_astronaut_floating",
+      "category": "characters",
+      "style": "chibi",
+      "filename": "friendly_baby_astronaut_floating_chibi.png",
+      "url": "cute_images/friendly_baby_astronaut_floating_chibi.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute chibi friendly baby astronaut floating",
+      "tags": [
+        "friendly",
+        "baby",
+        "astronaut",
+        "floating",
+        "chibi",
+        "characters",
+        "png"
+      ],
+      "dominant_colors": [
+        "#fde1bf",
+        "#593e2a",
+        "#cbcbba",
+        "#ae946d"
+      ],
+      "prompt": "cute friendly baby astronaut floating, cute chibi character, big head tiny body, sparkling eyes, cel-shaded vibrant colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:01:56.813866+00:00"
+    },
+    {
+      "id": "glossy_magnifying_glass_search_icon_with_icon",
+      "name": "Glossy Magnifying Glass Search Icon With Star",
+      "slug": "glossy_magnifying_glass_search_icon_with",
+      "category": "icons",
+      "style": "icon",
+      "filename": "glossy_magnifying_glass_search_icon_with_icon.png",
+      "url": "cute_images/glossy_magnifying_glass_search_icon_with_icon.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute icon glossy magnifying glass search icon with star",
+      "tags": [
+        "glossy",
+        "magnifying",
+        "glass",
+        "search",
+        "icon",
+        "star",
+        "icons",
+        "png"
+      ],
+      "dominant_colors": [
+        "#eaebe2",
+        "#e7b434",
+        "#da780b",
+        "#fff3ba"
+      ],
+      "prompt": "cute glossy magnifying glass search icon with star, cute glossy 3D app icon, chunky rounded toy look, vibrant colors, soft specular highlights, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:02:06.121327+00:00"
+    },
+    {
+      "id": "glossy_pink_heart_notification_icon_icon",
+      "name": "Glossy Pink Heart Notification Icon",
+      "slug": "glossy_pink_heart_notification_icon",
+      "category": "icons",
+      "style": "icon",
+      "filename": "glossy_pink_heart_notification_icon_icon.png",
+      "url": "cute_images/glossy_pink_heart_notification_icon_icon.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute icon glossy pink heart notification icon",
+      "tags": [
+        "glossy",
+        "pink",
+        "heart",
+        "notification",
+        "icon",
+        "icons",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ffc0d5",
+        "#ff7caa",
+        "#ffa5c7",
+        "#f14476"
+      ],
+      "prompt": "cute glossy pink heart notification icon, cute glossy 3D app icon, chunky rounded toy look, vibrant colors, soft specular highlights, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:02:15.289076+00:00"
+    },
+    {
+      "id": "smiling_pink_frosted_cupcake_with_cherry_kawaii",
+      "name": "Smiling Pink Frosted Cupcake With Cherry",
+      "slug": "smiling_pink_frosted_cupcake_with_cherry",
+      "category": "food",
+      "style": "kawaii",
+      "filename": "smiling_pink_frosted_cupcake_with_cherry_kawaii.png",
+      "url": "cute_images/smiling_pink_frosted_cupcake_with_cherry_kawaii.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute kawaii smiling pink frosted cupcake with cherry",
+      "tags": [
+        "smiling",
+        "pink",
+        "frosted",
+        "cupcake",
+        "cherry",
+        "kawaii",
+        "food",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ffbcb7",
+        "#dc6e75",
+        "#ffccc4",
+        "#bccc7a"
+      ],
+      "prompt": "cute smiling pink frosted cupcake with cherry, adorable kawaii art, big sparkling eyes, rosy cheeks, vibrant pastel colors, clean outlines, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:02:24.398172+00:00"
+    },
+    {
+      "id": "happy_avocado_toast_with_rosy_cheeks_sticker",
+      "name": "Happy Avocado Toast With Rosy Cheeks",
+      "slug": "happy_avocado_toast_with_rosy_cheeks",
+      "category": "food",
+      "style": "sticker",
+      "filename": "happy_avocado_toast_with_rosy_cheeks_sticker.png",
+      "url": "cute_images/happy_avocado_toast_with_rosy_cheeks_sticker.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute sticker happy avocado toast with rosy cheeks",
+      "tags": [
+        "happy",
+        "avocado",
+        "toast",
+        "rosy",
+        "cheeks",
+        "sticker",
+        "food",
+        "png"
+      ],
+      "dominant_colors": [
+        "#bedd23",
+        "#ed7e51",
+        "#6c3d20",
+        "#dbd33c"
+      ],
+      "prompt": "cute happy avocado toast with rosy cheeks, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T00:02:33.692233+00:00"
+    }
+  ]
+}
