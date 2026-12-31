@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:14:42.350263+00:00",
-  "count": 135,
+  "updated_at": "2026-12-31T05:33:18.363011+00:00",
+  "count": 140,
   "categories": [
     {
       "id": "animals",
@@ -4656,6 +4656,173 @@
       ],
       "prompt": "cute dreamy toucan holding music note, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
       "created_at": "2026-12-31T05:14:42.350182+00:00"
+    },
+    {
+      "id": "bouncy_persian_cat_holding_cozy_book_plush",
+      "name": "Bouncy Persian Cat Holding Cozy Book",
+      "slug": "bouncy_persian_cat_holding_cozy_book",
+      "category": "animals",
+      "style": "plush",
+      "filename": "bouncy_persian_cat_holding_cozy_book_plush.png",
+      "url": "cute_images/bouncy_persian_cat_holding_cozy_book_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush bouncy persian cat holding cozy book",
+      "tags": [
+        "persian",
+        "cat",
+        "bouncy",
+        "animals",
+        "plush",
+        "holding",
+        "cozy",
+        "book",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ac8e6f",
+        "#dfcdb6",
+        "#cab090",
+        "#73593e"
+      ],
+      "prompt": "cute bouncy persian cat holding cozy book, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:18:21.445584+00:00"
+    },
+    {
+      "id": "happy_capybara_wearing_floral_headband_3d",
+      "name": "Happy Capybara Wearing Floral Headband",
+      "slug": "happy_capybara_wearing_floral_headband",
+      "category": "animals",
+      "style": "3d",
+      "filename": "happy_capybara_wearing_floral_headband_3d.png",
+      "url": "cute_images/happy_capybara_wearing_floral_headband_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d happy capybara wearing floral headband",
+      "tags": [
+        "capybara",
+        "happy",
+        "animals",
+        "3d",
+        "wearing",
+        "floral",
+        "headband",
+        "png"
+      ],
+      "dominant_colors": [
+        "#df9e69",
+        "#72432b",
+        "#b47d56",
+        "#eeb986"
+      ],
+      "prompt": "cute happy capybara wearing floral headband, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:22:01.302084+00:00"
+    },
+    {
+      "id": "playful_toucan_hugging_tiny_pumpkin_sticker",
+      "name": "Playful Toucan Hugging Tiny Pumpkin",
+      "slug": "playful_toucan_hugging_tiny_pumpkin",
+      "category": "animals",
+      "style": "sticker",
+      "filename": "playful_toucan_hugging_tiny_pumpkin_sticker.png",
+      "url": "cute_images/playful_toucan_hugging_tiny_pumpkin_sticker.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute sticker playful toucan hugging tiny pumpkin",
+      "tags": [
+        "toucan",
+        "playful",
+        "animals",
+        "sticker",
+        "hugging",
+        "pumpkin",
+        "png"
+      ],
+      "dominant_colors": [
+        "#eab20b",
+        "#1f1c1b",
+        "#f3dd1d",
+        "#ad6009"
+      ],
+      "prompt": "cute playful toucan hugging tiny pumpkin, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:25:47.786155+00:00"
+    },
+    {
+      "id": "proud_maple_moth_sitting_in_ceramic_mug_chibi",
+      "name": "Proud Maple Moth Sitting In Ceramic Mug",
+      "slug": "proud_maple_moth_sitting_in_ceramic_mug",
+      "category": "animals",
+      "style": "chibi",
+      "filename": "proud_maple_moth_sitting_in_ceramic_mug_chibi.png",
+      "url": "cute_images/proud_maple_moth_sitting_in_ceramic_mug_chibi.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute chibi proud maple moth sitting in ceramic mug",
+      "tags": [
+        "maple",
+        "moth",
+        "proud",
+        "animals",
+        "chibi",
+        "sitting",
+        "ceramic",
+        "mug",
+        "png"
+      ],
+      "dominant_colors": [
+        "#fab868",
+        "#a46335",
+        "#e3a05d",
+        "#f1d7ab"
+      ],
+      "prompt": "cute proud maple moth sitting in ceramic mug, cute chibi character, big head tiny body, sparkling eyes, cel-shaded vibrant colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:29:28.539381+00:00"
+    },
+    {
+      "id": "sweet_baby_whale_wearing_cozy_beanie_sticker",
+      "name": "Sweet Baby Whale Wearing Cozy Beanie",
+      "slug": "sweet_baby_whale_wearing_cozy_beanie",
+      "category": "animals",
+      "style": "sticker",
+      "filename": "sweet_baby_whale_wearing_cozy_beanie_sticker.png",
+      "url": "cute_images/sweet_baby_whale_wearing_cozy_beanie_sticker.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute sticker sweet baby whale wearing cozy beanie",
+      "tags": [
+        "baby",
+        "whale",
+        "sweet",
+        "animals",
+        "sticker",
+        "wearing",
+        "cozy",
+        "beanie",
+        "png"
+      ],
+      "dominant_colors": [
+        "#87c8ee",
+        "#eff3dd",
+        "#7c4037",
+        "#a2aab2"
+      ],
+      "prompt": "cute sweet baby whale wearing cozy beanie, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:33:18.362916+00:00"
     }
   ]
 }
