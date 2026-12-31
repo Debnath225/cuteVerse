@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:49:00.558436+00:00",
-  "count": 160,
+  "updated_at": "2026-12-31T07:07:34.137750+00:00",
+  "count": 165,
   "categories": [
     {
       "id": "animals",
@@ -5492,6 +5492,175 @@
       ],
       "prompt": "cute curious black kitten hugging soft pillow, adorable kawaii art, big sparkling eyes, rosy cheeks, vibrant pastel colors, clean outlines, isolated centered on pure solid white background, no text, no watermark",
       "created_at": "2026-12-31T06:49:00.558341+00:00"
+    },
+    {
+      "id": "blushing_husky_puppy_sitting_in_ceramic_kawaii",
+      "name": "Blushing Husky Puppy Sitting In Ceramic Mug",
+      "slug": "blushing_husky_puppy_sitting_in_ceramic",
+      "category": "animals",
+      "style": "kawaii",
+      "filename": "blushing_husky_puppy_sitting_in_ceramic_kawaii.png",
+      "url": "cute_images/blushing_husky_puppy_sitting_in_ceramic_kawaii.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute kawaii blushing husky puppy sitting in ceramic mug",
+      "tags": [
+        "husky",
+        "puppy",
+        "blushing",
+        "animals",
+        "kawaii",
+        "sitting",
+        "ceramic",
+        "mug",
+        "png"
+      ],
+      "dominant_colors": [
+        "#b8a999",
+        "#fbf7ef",
+        "#dfd5c7",
+        "#8c796c"
+      ],
+      "prompt": "cute blushing husky puppy sitting in ceramic mug, adorable kawaii art, big sparkling eyes, rosy cheeks, vibrant pastel colors, clean outlines, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:52:36.192598+00:00"
+    },
+    {
+      "id": "proud_baby_goat_wearing_floral_headband_plush",
+      "name": "Proud Baby Goat Wearing Floral Headband",
+      "slug": "proud_baby_goat_wearing_floral_headband",
+      "category": "animals",
+      "style": "plush",
+      "filename": "proud_baby_goat_wearing_floral_headband_plush.png",
+      "url": "cute_images/proud_baby_goat_wearing_floral_headband_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush proud baby goat wearing floral headband",
+      "tags": [
+        "baby",
+        "goat",
+        "proud",
+        "animals",
+        "plush",
+        "wearing",
+        "floral",
+        "headband",
+        "png"
+      ],
+      "dominant_colors": [
+        "#a1876b",
+        "#e5d6c2",
+        "#c4ac8e",
+        "#75563c"
+      ],
+      "prompt": "cute proud baby goat wearing floral headband, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:56:26.194580+00:00"
+    },
+    {
+      "id": "shy_jellyfish_holding_sparkling_gem_kawaii",
+      "name": "Shy Jellyfish Holding Sparkling Gem",
+      "slug": "shy_jellyfish_holding_sparkling_gem",
+      "category": "animals",
+      "style": "kawaii",
+      "filename": "shy_jellyfish_holding_sparkling_gem_kawaii.png",
+      "url": "cute_images/shy_jellyfish_holding_sparkling_gem_kawaii.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute kawaii shy jellyfish holding sparkling gem",
+      "tags": [
+        "jellyfish",
+        "shy",
+        "animals",
+        "kawaii",
+        "holding",
+        "sparkling",
+        "gem",
+        "png"
+      ],
+      "dominant_colors": [
+        "#fed8c4",
+        "#e0bab0",
+        "#8dded6",
+        "#c47b7d"
+      ],
+      "prompt": "cute shy jellyfish holding sparkling gem, adorable kawaii art, big sparkling eyes, rosy cheeks, vibrant pastel colors, clean outlines, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T07:00:05.845034+00:00"
+    },
+    {
+      "id": "dreamy_kangaroo_joey_holding_warm_teacup_plush",
+      "name": "Dreamy Kangaroo Joey Holding Warm Teacup",
+      "slug": "dreamy_kangaroo_joey_holding_warm_teacup",
+      "category": "animals",
+      "style": "plush",
+      "filename": "dreamy_kangaroo_joey_holding_warm_teacup_plush.png",
+      "url": "cute_images/dreamy_kangaroo_joey_holding_warm_teacup_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush dreamy kangaroo joey holding warm teacup",
+      "tags": [
+        "kangaroo",
+        "joey",
+        "dreamy",
+        "animals",
+        "plush",
+        "holding",
+        "warm",
+        "teacup",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ae7e4d",
+        "#edbb82",
+        "#7e4e27",
+        "#b9aa89"
+      ],
+      "prompt": "cute dreamy kangaroo joey holding warm teacup, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T07:03:45.142771+00:00"
+    },
+    {
+      "id": "playful_baby_penguin_holding_honey_jar_plush",
+      "name": "Playful Baby Penguin Holding Honey Jar",
+      "slug": "playful_baby_penguin_holding_honey_jar",
+      "category": "animals",
+      "style": "plush",
+      "filename": "playful_baby_penguin_holding_honey_jar_plush.png",
+      "url": "cute_images/playful_baby_penguin_holding_honey_jar_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush playful baby penguin holding honey jar",
+      "tags": [
+        "baby",
+        "penguin",
+        "playful",
+        "animals",
+        "plush",
+        "holding",
+        "honey",
+        "jar",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ece6d1",
+        "#b59462",
+        "#5b4735",
+        "#d9c387"
+      ],
+      "prompt": "cute playful baby penguin holding honey jar, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T07:07:34.137423+00:00"
     }
   ]
 }
