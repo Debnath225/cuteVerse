@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:52:27.408694+00:00",
-  "count": 145,
+  "updated_at": "2026-12-31T06:11:44.941559+00:00",
+  "count": 150,
   "categories": [
     {
       "id": "animals",
@@ -4991,6 +4991,172 @@
       ],
       "prompt": "cute joyful snail wearing rain boots, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
       "created_at": "2026-12-31T05:52:27.408482+00:00"
+    },
+    {
+      "id": "smiling_beluga_holding_warm_teacup_clay",
+      "name": "Smiling Beluga Holding Warm Teacup",
+      "slug": "smiling_beluga_holding_warm_teacup",
+      "category": "animals",
+      "style": "clay",
+      "filename": "smiling_beluga_holding_warm_teacup_clay.png",
+      "url": "cute_images/smiling_beluga_holding_warm_teacup_clay.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute clay smiling beluga holding warm teacup",
+      "tags": [
+        "beluga",
+        "smiling",
+        "animals",
+        "clay",
+        "holding",
+        "warm",
+        "teacup",
+        "png"
+      ],
+      "dominant_colors": [
+        "#b4998f",
+        "#f3e6d6",
+        "#ccb4a9",
+        "#8b6e61"
+      ],
+      "prompt": "cute smiling beluga holding warm teacup, cute 3D polymer clay toy, rounded squishy shape, glossy eyes, rosy cheeks, bright vibrant colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:56:23.311957+00:00"
+    },
+    {
+      "id": "joyful_beaver_holding_blue_hydrangea_plush",
+      "name": "Joyful Beaver Holding Blue Hydrangea",
+      "slug": "joyful_beaver_holding_blue_hydrangea",
+      "category": "animals",
+      "style": "plush",
+      "filename": "joyful_beaver_holding_blue_hydrangea_plush.png",
+      "url": "cute_images/joyful_beaver_holding_blue_hydrangea_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush joyful beaver holding blue hydrangea",
+      "tags": [
+        "beaver",
+        "joyful",
+        "animals",
+        "plush",
+        "holding",
+        "blue",
+        "hydrangea",
+        "png"
+      ],
+      "dominant_colors": [
+        "#98734d",
+        "#885130",
+        "#523120",
+        "#9d9c68"
+      ],
+      "prompt": "cute joyful beaver holding blue hydrangea, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:00:05.273977+00:00"
+    },
+    {
+      "id": "curious_meerkat_wearing_round_sunglasses_chibi",
+      "name": "Curious Meerkat Wearing Round Sunglasses",
+      "slug": "curious_meerkat_wearing_round_sunglasses",
+      "category": "animals",
+      "style": "chibi",
+      "filename": "curious_meerkat_wearing_round_sunglasses_chibi.png",
+      "url": "cute_images/curious_meerkat_wearing_round_sunglasses_chibi.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute chibi curious meerkat wearing round sunglasses",
+      "tags": [
+        "meerkat",
+        "curious",
+        "animals",
+        "chibi",
+        "wearing",
+        "round",
+        "sunglasses",
+        "png"
+      ],
+      "dominant_colors": [
+        "#e5bb87",
+        "#a27b4f",
+        "#574532",
+        "#bca680"
+      ],
+      "prompt": "cute curious meerkat wearing round sunglasses, cute chibi character, big head tiny body, sparkling eyes, cel-shaded vibrant colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:04:05.976862+00:00"
+    },
+    {
+      "id": "joyful_flamingo_holding_blue_hydrangea_3d",
+      "name": "Joyful Flamingo Holding Blue Hydrangea",
+      "slug": "joyful_flamingo_holding_blue_hydrangea",
+      "category": "animals",
+      "style": "3d",
+      "filename": "joyful_flamingo_holding_blue_hydrangea_3d.png",
+      "url": "cute_images/joyful_flamingo_holding_blue_hydrangea_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d joyful flamingo holding blue hydrangea",
+      "tags": [
+        "flamingo",
+        "joyful",
+        "animals",
+        "3d",
+        "holding",
+        "blue",
+        "hydrangea",
+        "png"
+      ],
+      "dominant_colors": [
+        "#f0888f",
+        "#a8404e",
+        "#d96574",
+        "#f5b1ab"
+      ],
+      "prompt": "cute joyful flamingo holding blue hydrangea, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:07:57.642799+00:00"
+    },
+    {
+      "id": "playful_baby_goat_holding_paper_plane_plush",
+      "name": "Playful Baby Goat Holding Paper Plane",
+      "slug": "playful_baby_goat_holding_paper_plane",
+      "category": "animals",
+      "style": "plush",
+      "filename": "playful_baby_goat_holding_paper_plane_plush.png",
+      "url": "cute_images/playful_baby_goat_holding_paper_plane_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush playful baby goat holding paper plane",
+      "tags": [
+        "baby",
+        "goat",
+        "playful",
+        "animals",
+        "plush",
+        "holding",
+        "paper",
+        "plane",
+        "png"
+      ],
+      "dominant_colors": [
+        "#d0af7e",
+        "#bd9461",
+        "#ecd2a4",
+        "#9b5a23"
+      ],
+      "prompt": "cute playful baby goat holding paper plane, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T06:11:44.941377+00:00"
     }
   ]
 }
