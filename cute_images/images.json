@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:33:18.363011+00:00",
-  "count": 140,
+  "updated_at": "2026-12-31T05:52:27.408694+00:00",
+  "count": 145,
   "categories": [
     {
       "id": "animals",
@@ -4823,6 +4823,174 @@
       ],
       "prompt": "cute sweet baby whale wearing cozy beanie, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
       "created_at": "2026-12-31T05:33:18.362916+00:00"
+    },
+    {
+      "id": "sleepy_badger_wearing_wizard_hat_plush",
+      "name": "Sleepy Badger Wearing Wizard Hat",
+      "slug": "sleepy_badger_wearing_wizard_hat",
+      "category": "animals",
+      "style": "plush",
+      "filename": "sleepy_badger_wearing_wizard_hat_plush.png",
+      "url": "cute_images/sleepy_badger_wearing_wizard_hat_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush sleepy badger wearing wizard hat",
+      "tags": [
+        "badger",
+        "sleepy",
+        "animals",
+        "plush",
+        "wearing",
+        "wizard",
+        "hat",
+        "png"
+      ],
+      "dominant_colors": [
+        "#393026",
+        "#997c5a",
+        "#dcc28b",
+        "#914a38"
+      ],
+      "prompt": "cute sleepy badger wearing wizard hat, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:37:08.076413+00:00"
+    },
+    {
+      "id": "playful_kiwi_bird_wearing_rain_boots_3d",
+      "name": "Playful Kiwi Bird Wearing Rain Boots",
+      "slug": "playful_kiwi_bird_wearing_rain_boots",
+      "category": "animals",
+      "style": "3d",
+      "filename": "playful_kiwi_bird_wearing_rain_boots_3d.png",
+      "url": "cute_images/playful_kiwi_bird_wearing_rain_boots_3d.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute 3d playful kiwi bird wearing rain boots",
+      "tags": [
+        "kiwi",
+        "bird",
+        "playful",
+        "animals",
+        "3d",
+        "wearing",
+        "rain",
+        "boots",
+        "png"
+      ],
+      "dominant_colors": [
+        "#9b9c10",
+        "#a8c11c",
+        "#e5de4a",
+        "#7c6c04"
+      ],
+      "prompt": "cute playful kiwi bird wearing rain boots, cute 3D animated character, Pixar style, big glossy eyes, rosy cheeks, vibrant colors, soft studio light, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:40:55.660668+00:00"
+    },
+    {
+      "id": "cheerful_ginger_cat_holding_sparkling_ge_plush",
+      "name": "Cheerful Ginger Cat Holding Sparkling Gem",
+      "slug": "cheerful_ginger_cat_holding_sparkling_ge",
+      "category": "animals",
+      "style": "plush",
+      "filename": "cheerful_ginger_cat_holding_sparkling_ge_plush.png",
+      "url": "cute_images/cheerful_ginger_cat_holding_sparkling_ge_plush.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute plush cheerful ginger cat holding sparkling gem",
+      "tags": [
+        "ginger",
+        "cat",
+        "cheerful",
+        "animals",
+        "plush",
+        "holding",
+        "sparkling",
+        "gem",
+        "png"
+      ],
+      "dominant_colors": [
+        "#db9e5e",
+        "#c38040",
+        "#e9bf8d",
+        "#895020"
+      ],
+      "prompt": "cute cheerful ginger cat holding sparkling gem, adorable fuzzy plushie toy, soft fabric texture, shiny eyes, bright saturated colors, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:44:56.531803+00:00"
+    },
+    {
+      "id": "curious_baby_giraffe_sitting_on_fluffy_c_sticker",
+      "name": "Curious Baby Giraffe Sitting On Fluffy Cloud",
+      "slug": "curious_baby_giraffe_sitting_on_fluffy_c",
+      "category": "animals",
+      "style": "sticker",
+      "filename": "curious_baby_giraffe_sitting_on_fluffy_c_sticker.png",
+      "url": "cute_images/curious_baby_giraffe_sitting_on_fluffy_c_sticker.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute sticker curious baby giraffe sitting on fluffy cloud",
+      "tags": [
+        "baby",
+        "giraffe",
+        "curious",
+        "animals",
+        "sticker",
+        "sitting",
+        "fluffy",
+        "cloud",
+        "png"
+      ],
+      "dominant_colors": [
+        "#ffe27b",
+        "#e4a873",
+        "#884b19",
+        "#e6e1c9"
+      ],
+      "prompt": "cute curious baby giraffe sitting on fluffy cloud, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:48:39.804208+00:00"
+    },
+    {
+      "id": "joyful_snail_wearing_rain_boots_sticker",
+      "name": "Joyful Snail Wearing Rain Boots",
+      "slug": "joyful_snail_wearing_rain_boots",
+      "category": "animals",
+      "style": "sticker",
+      "filename": "joyful_snail_wearing_rain_boots_sticker.png",
+      "url": "cute_images/joyful_snail_wearing_rain_boots_sticker.png",
+      "format": "png",
+      "transparent": true,
+      "width": 512,
+      "height": 512,
+      "aspect_ratio": "512:512",
+      "alt": "Cute sticker joyful snail wearing rain boots",
+      "tags": [
+        "snail",
+        "joyful",
+        "animals",
+        "sticker",
+        "wearing",
+        "rain",
+        "boots",
+        "png"
+      ],
+      "dominant_colors": [
+        "#f69e38",
+        "#f1f7f4",
+        "#6d301c",
+        "#fff0aa"
+      ],
+      "prompt": "cute joyful snail wearing rain boots, cute vinyl sticker, white border, bold outlines, saturated candy colors, cheerful smile, isolated centered on pure solid white background, no text, no watermark",
+      "created_at": "2026-12-31T05:52:27.408482+00:00"
     }
   ]
 }
